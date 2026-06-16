@@ -1,0 +1,21 @@
+@ApiEstudiantes_HostAddress = http://localhost:5202
+
+POST {{ApiEstudiantes_HostAddress}}/estudiantes
+Content-Type: application/json
+
+{
+  "nombre": "Pedro Ramos",
+  "carrera": "Redes"
+}
+
+###
+PUT {{ApiEstudiantes_HostAddress}}/estudiantes/1
+Content-Type: application/json
+
+{
+  "nombre": "MaBe Acosta Actualizada",
+  "carrera": "Tecnologias"
+}
+###
+
+DELETE {{ApiEstudiantes_HostAddress}}/estudiantes/4

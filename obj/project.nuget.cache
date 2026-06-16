@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "FkRLwNFmE6I=",
+  "success": true,
+  "projectFilePath": "C:\\REST\\proyecto\\ApiEstudiantes\\ApiEstudiantes.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Rosario Chasi\\.nuget\\packages\\dapper\\2.1.79\\dapper.2.1.79.nupkg.sha512",
+    "C:\\Users\\Rosario Chasi\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.8\\microsoft.aspnetcore.openapi.10.0.8.nupkg.sha512",
+    "C:\\Users\\Rosario Chasi\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
+    "C:\\Users\\Rosario Chasi\\.nuget\\packages\\npgsql\\10.0.3\\npgsql.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
